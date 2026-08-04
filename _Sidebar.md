@@ -1,43 +1,31 @@
-# Wiki Navigation
+## Wiki Navigation
 
-Use this index to explore the documentation, workbook structure, calculation methodology, validation controls, and publishing workflow.
+### 🚀 Start Here
 
----
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Workbook Sheet Guide](Workbook-Sheet-Guide)
+- [Taxpayer Categories](Taxpayer-Categories)
 
-## 🚀 Getting Started
+### 🧮 Calculations
 
-* [[Home](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Home)](Home)
-* [[Getting Started](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Getting-Started)](Getting-Started)
-* [[Workbook Sheet Guide](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Workbook-Sheet-Guide)](Workbook-Sheet-Guide)
-* [[Taxpayer Categories](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Taxpayer-Categories)](Taxpayer-Categories)
+- [Formula Methodology](Formula-Methodology)
+- [Source Register](Source-Register)
 
-## 🧮 Methodology and Calculations
+### ✅ Quality & Governance
 
-* [[Formula Methodology](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Formula-Methodology)](Formula-Methodology)
-* [[Source Register](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Source-Register)](Source-Register)
+- [Workbook QA](Workbook-QA)
+- [Validation & Release Gates](Validation-and-Release-Gates)
+- [Workbook Maintenance](Workbook-Maintenance)
+- [Workbook Security](Workbook-Security)
 
-## ✅ Quality Assurance and Governance
+### 📦 Publishing
 
-* [[Workbook QA](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Workbook-QA)](Workbook-QA)
-* [[Validation and Release Gates](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Validation-and-Release-Gates)](Validation-and-Release-Gates)
-* [[Workbook Maintenance](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Workbook-Maintenance)](Workbook-Maintenance)
-* [[Workbook Security](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Workbook-Security)](Workbook-Security)
+- [GitHub & Kaggle Publishing](GitHub-and-Kaggle-Publishing)
+- [Kaggle Dataset Setup](Kaggle-Dataset-Setup)
 
-## 📦 Publishing and Distribution
+### 🗺️ Planning & Support
 
-* [[GitHub and Kaggle Publishing](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/GitHub-and-Kaggle-Publishing)](GitHub-and-Kaggle-Publishing)
-* [[Kaggle Dataset Setup](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Kaggle-Dataset-Setup)](Kaggle-Dataset-Setup)
-
-## 🗺️ Project Planning and Support
-
-* [[Roadmap](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Roadmap)](Roadmap)
-* [[FAQ](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/FAQ)](FAQ)
-* [[Final Wiki Index](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Final-Wiki-Index)](Final-Wiki-Index)
-
----
-
-> [!TIP]
-> New users should begin with **[[Getting Started](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Getting-Started)](Getting-Started)** and then review the **[[Workbook Sheet Guide](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Workbook-Sheet-Guide)](Workbook-Sheet-Guide)**.
-
-> [!NOTE]
-> Calculation logic, policy references, and validation requirements are documented separately to keep the workbook transparent, auditable, and maintainable.
+- [Roadmap](Roadmap)
+- [FAQ](FAQ)
+- [Final Wiki Index](Final-Wiki-Index)
