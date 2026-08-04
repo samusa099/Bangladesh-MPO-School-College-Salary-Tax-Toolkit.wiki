@@ -1,6 +1,8 @@
 # 🧭 Wiki Navigation
 
-> Complete documentation for the **Bangladesh MPO School & College Salary Tax Toolkit**.
+> **Complete documentation hub for the Bangladesh MPO School & College Salary Tax Toolkit.**
+
+---
 
 ## 🏠 Start Here
 
@@ -11,6 +13,8 @@
 * [[Scope Boundaries](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Scope-Boundaries)](Scope-Boundaries)
 * [[MPO School & College Only](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/MPO-School-College-Only)](MPO-School-College-Only)
 * [[Limitations](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Limitations)](Limitations)
+
+---
 
 ## 📊 Workbook Guides
 
@@ -23,6 +27,8 @@
 * [[Salary Component Dictionary](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Salary-Component-Dictionary)](Salary-Component-Dictionary)
 * [[Excel Design Principles](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Excel-Design-Principles)](Excel-Design-Principles)
 
+---
+
 ## 🧾 Salary & Tax Methodology
 
 * [[Research Pack 01](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Research-Pack-01)](Research-Pack-01)
@@ -32,6 +38,8 @@
 * [[Tax Year Management](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Tax-Year-Management)](Tax-Year-Management)
 * [[Source Register](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Source-Register)](Source-Register)
 * [[Formula Change Log](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Formula-Change-Log)](Formula-Change-Log)
+
+---
 
 ## ✅ Quality, Review & Security
 
@@ -45,6 +53,8 @@
 * [[Review Checklist](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Review-Checklist)](Review-Checklist)
 * [[Data Privacy](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Data-Privacy)](Data-Privacy)
 
+---
+
 ## 📦 Release & Asset Management
 
 * [[Asset Naming Convention](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Asset-Naming-Convention)](Asset-Naming-Convention)
@@ -57,6 +67,8 @@
 * [[Public Release Checklist](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Public-Release-Checklist)](Public-Release-Checklist)
 * [[Prepared Files](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Prepared-Files)](Prepared-Files)
 
+---
+
 ## 🐙 GitHub, Kaggle & Contribution
 
 * [[GitHub & Kaggle Publishing](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/GitHub-and-Kaggle-Publishing)](GitHub-and-Kaggle-Publishing)
@@ -68,14 +80,18 @@
 * [[Automation Notes](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Automation-Notes)](Automation-Notes)
 * [[Upload Binaries Command](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Upload-Binaries-Command)](Upload-Binaries-Command)
 
-## 🖼️ README & Visual Assets
+---
+
+## 📘 README & Visual Assets
 
 * [[README Quick Links](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/README-Quick-Links)](README-Quick-Links)
 * [[README Image Placement](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/README-Image-Placement)](README-Image-Placement)
 * [[README-to-Wiki Mapping](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/README-to-Wiki-Mapping)](README-to-Wiki-Mapping)
 * [[Project Resource Map](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Project-Resource-Map)](Project-Resource-Map)
 
-## 🗺️ Governance & Project Records
+---
+
+## 🧭 Governance & Project Records
 
 * [[Roadmap](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Roadmap)](Roadmap)
 * [[Changelog v0.1.2](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Changelog-v0.1.2)](Changelog-v0.1.2)
@@ -91,8 +107,12 @@
 * [[Wiki PR Summary](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Wiki-PR-Summary)](Wiki-PR-Summary)
 * [[What to Do Next](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/What-to-Do-Next)](What-to-Do-Next)
 
-## 📚 Help & Reference
+---
+
+## 📚 Reference
 
 * [[Glossary](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Glossary)](Glossary)
 * [[FAQ](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/FAQ)](FAQ)
 * [[Final Wiki Index](https://chatgpt.com/g/g-p-6a701885ef4c81919f62cdd8496bbd5d-github/c/Final-Wiki-Index)](Final-Wiki-Index)
+
+---
